@@ -156,11 +156,14 @@ const EnhancedFrostPrediction = () => {
         {/* Header */}
         <div className="mb-8 text-center">
           <h1 className="text-3xl font-bold flex items-center justify-center gap-3 text-sky-800">
-            <CloudSnow className="w-10 h-10 text-sky-600" />
-            Sistema Avanzado de Predicción de Heladas
+            <CloudSnow className="w-10 h-10 text-cyan-500" />
+            WayraFrost
           </h1>
-          <p className="text-gray-600 mt-2">
-            Análisis con ML + APIs Meteorológicas + Inteligencia Artificial
+          <p className="text-lg text-sky-600 font-medium">
+            Sistema Inteligente de Predicción de Heladas
+          </p>
+          <p className="text-gray-500 text-sm mt-1">
+            ML + APIs Meteorológicas + IA | Huayao, Junín
           </p>
         </div>
 

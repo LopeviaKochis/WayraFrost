@@ -33,11 +33,12 @@ CORS(app)  # Permitir requests desde React
 MODEL_PATH = "frost_model.pkl"
 model_package = None
 
-# Localidad por defecto (puede configurarse)
+# Localidad por defecto - Huayao, Junín (datos de entrenamiento del modelo)
 DEFAULT_LOCATION = {
-    "name": "Puno, Perú",
-    "latitude": -15.8402,
-    "longitude": -70.0219
+    "name": "Huayao, Junín",
+    "latitude": -12.0418,
+    "longitude": -75.3209,
+    "elevation": 3308
 }
 
 
@@ -544,19 +545,19 @@ def predict_enhanced():
 @app.route("/api/locations", methods=["GET"])
 def get_locations():
     """
-    Retorna lista de ubicaciones predefinidas para el altiplano peruano.
+    Retorna lista de ubicaciones predefinidas para la región Junín y alrededores.
     """
     locations = [
-        {"name": "Puno", "latitude": -15.8402, "longitude": -70.0219, "elevation": 3827},
-        {"name": "Juliaca", "latitude": -15.5000, "longitude": -70.1333, "elevation": 3825},
-        {"name": "Ayaviri", "latitude": -14.8833, "longitude": -70.5833, "elevation": 3920},
-        {"name": "Ilave", "latitude": -16.0833, "longitude": -69.6500, "elevation": 3850},
-        {"name": "Juli", "latitude": -16.2167, "longitude": -69.4500, "elevation": 3869},
-        {"name": "Desaguadero", "latitude": -16.5667, "longitude": -69.0333, "elevation": 3808},
-        {"name": "Lampa", "latitude": -15.3500, "longitude": -70.3667, "elevation": 3892},
-        {"name": "Azángaro", "latitude": -14.9167, "longitude": -70.2000, "elevation": 3859},
-        {"name": "Huancané", "latitude": -15.2000, "longitude": -69.7667, "elevation": 3841},
-        {"name": "Moho", "latitude": -15.3500, "longitude": -69.5000, "elevation": 3812},
+        {"name": "Huayao", "latitude": -12.0418, "longitude": -75.3209, "elevation": 3308},
+        {"name": "Huancayo", "latitude": -12.0651, "longitude": -75.2049, "elevation": 3271},
+        {"name": "Jauja", "latitude": -11.7753, "longitude": -75.4997, "elevation": 3390},
+        {"name": "Concepción", "latitude": -11.9178, "longitude": -75.3139, "elevation": 3283},
+        {"name": "Chupaca", "latitude": -12.0597, "longitude": -75.2886, "elevation": 3263},
+        {"name": "Tarma", "latitude": -11.4192, "longitude": -75.6903, "elevation": 3053},
+        {"name": "La Oroya", "latitude": -11.5231, "longitude": -75.9006, "elevation": 3745},
+        {"name": "Junín", "latitude": -11.1583, "longitude": -75.9931, "elevation": 4105},
+        {"name": "San Jerónimo de Tunán", "latitude": -12.0333, "longitude": -75.2833, "elevation": 3274},
+        {"name": "Sicaya", "latitude": -12.0167, "longitude": -75.2833, "elevation": 3269},
     ]
     return jsonify({"locations": locations, "default": DEFAULT_LOCATION})
 
